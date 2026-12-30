@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結するBMI計算アプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/bmi-calc/
+
+## ライセンス
+
+[MIT License](LICENSE)
